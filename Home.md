@@ -1,2 +1,2 @@
 Welcome to the hello-world wiki!
-https://github.com/bucknellu/Nyan.wiki.git
+[link to nyan](https://github.com/bucknellu/Nyan.wiki.git)
